@@ -5,6 +5,8 @@ VisualStudioVersion = 17.3.32929.385
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Golden L2", "Golden L2\Golden L2.csproj", "{5633DBCD-D6EB-4723-BA9B-306CBD70F55B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KINOARXIV", "KINOARXIV\KINOARXIV.csproj", "{2487355E-95B1-498B-9214-960EC165E2C3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{5633DBCD-D6EB-4723-BA9B-306CBD70F55B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5633DBCD-D6EB-4723-BA9B-306CBD70F55B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5633DBCD-D6EB-4723-BA9B-306CBD70F55B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2487355E-95B1-498B-9214-960EC165E2C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2487355E-95B1-498B-9214-960EC165E2C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2487355E-95B1-498B-9214-960EC165E2C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2487355E-95B1-498B-9214-960EC165E2C3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
