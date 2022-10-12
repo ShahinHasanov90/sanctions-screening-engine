@@ -31,7 +31,7 @@ namespace KINOARXIV
 
             }
             baglanti.Close();
-            
+            MessageBox.Show("hahaha");
 
         }
 
