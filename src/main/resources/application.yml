@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: sanctions-screening-engine
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+screening:
+  data:
+    path: data/sample_sanctions.json
+  threshold:
+    high-risk: 0.90
+    medium-risk: 0.75
+    low-risk: 0.60
+  weights:
+    exact: 1.0
+    levenshtein: 0.8
+    jaro-winkler: 0.85
+    phonetic: 0.7
+  max-results: 10
+
+logging:
+  level:
+    com.customs.sanctions: INFO
