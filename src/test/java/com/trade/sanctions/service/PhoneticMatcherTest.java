@@ -1,4 +1,4 @@
-package com.customs.sanctions.service;
+package com.trade.sanctions.service;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

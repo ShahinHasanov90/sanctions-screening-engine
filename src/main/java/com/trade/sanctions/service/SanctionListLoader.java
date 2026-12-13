@@ -1,6 +1,6 @@
-package com.customs.sanctions.service;
+package com.trade.sanctions.service;
 
-import com.customs.sanctions.model.SanctionEntry;
+import com.trade.sanctions.model.SanctionEntry;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;

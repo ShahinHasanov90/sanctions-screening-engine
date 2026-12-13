@@ -6,7 +6,7 @@
 
 ## Overview
 
-Real-time sanctions list screening engine for trade compliance. Screens importer/exporter names against OFAC SDN, EU sanctions, and UN consolidated lists using fuzzy matching. Designed for customs clearance and trade finance KYC/AML workflows.
+Real-time sanctions list screening engine for trade compliance. Screens importer/exporter names against OFAC SDN, EU sanctions, and UN consolidated lists using fuzzy matching. Designed for import clearance and trade finance KYC/AML workflows.
 
 ## Features
 
@@ -16,7 +16,7 @@ Real-time sanctions list screening engine for trade compliance. Screens importer
 - **Jaro-Winkler similarity** -- Weighted string similarity optimized for short strings and person names
 - **Batch API** -- Screen multiple entities in a single request for high-throughput workflows
 - **Configurable thresholds** -- Tune match sensitivity per algorithm and define risk classification boundaries
-- **REST API** -- Simple JSON endpoints for integration with customs and trade finance systems
+- **REST API** -- Simple JSON endpoints for integration with trade compliance and trade finance systems
 
 ## Architecture
 

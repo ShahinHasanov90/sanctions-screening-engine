@@ -24,4 +24,4 @@ screening:
 
 logging:
   level:
-    com.customs.sanctions: INFO
+    com.trade.sanctions: INFO

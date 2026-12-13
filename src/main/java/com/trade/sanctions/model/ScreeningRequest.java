@@ -1,4 +1,4 @@
-package com.customs.sanctions.model;
+package com.trade.sanctions.model;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 

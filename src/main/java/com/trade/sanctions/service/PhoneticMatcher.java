@@ -1,4 +1,4 @@
-package com.customs.sanctions.service;
+package com.trade.sanctions.service;
 
 import org.apache.commons.codec.language.DoubleMetaphone;
 import org.apache.commons.codec.language.Soundex;

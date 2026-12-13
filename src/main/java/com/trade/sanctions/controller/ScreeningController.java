@@ -1,9 +1,9 @@
-package com.customs.sanctions.controller;
+package com.trade.sanctions.controller;
 
-import com.customs.sanctions.model.ScreeningRequest;
-import com.customs.sanctions.model.ScreeningResult;
-import com.customs.sanctions.service.SanctionListLoader;
-import com.customs.sanctions.service.ScreeningEngine;
+import com.trade.sanctions.model.ScreeningRequest;
+import com.trade.sanctions.model.ScreeningResult;
+import com.trade.sanctions.service.SanctionListLoader;
+import com.trade.sanctions.service.ScreeningEngine;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.ResponseEntity;

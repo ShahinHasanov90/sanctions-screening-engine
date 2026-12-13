@@ -11,7 +11,7 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.customs.sanctions</groupId>
+    <groupId>com.trade.sanctions</groupId>
     <artifactId>sanctions-screening-engine</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>

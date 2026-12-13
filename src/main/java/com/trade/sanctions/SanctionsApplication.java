@@ -1,4 +1,4 @@
-package com.customs.sanctions;
+package com.trade.sanctions;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

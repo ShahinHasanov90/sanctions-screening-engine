@@ -1,11 +1,11 @@
-package com.customs.sanctions.service;
+package com.trade.sanctions.service;
 
-import com.customs.sanctions.model.SanctionEntry;
-import com.customs.sanctions.model.ScreeningRequest;
-import com.customs.sanctions.model.ScreeningRequest.EntityType;
-import com.customs.sanctions.model.ScreeningResult;
-import com.customs.sanctions.model.ScreeningResult.MatchDetail;
-import com.customs.sanctions.model.ScreeningResult.RiskLevel;
+import com.trade.sanctions.model.SanctionEntry;
+import com.trade.sanctions.model.ScreeningRequest;
+import com.trade.sanctions.model.ScreeningRequest.EntityType;
+import com.trade.sanctions.model.ScreeningResult;
+import com.trade.sanctions.model.ScreeningResult.MatchDetail;
+import com.trade.sanctions.model.ScreeningResult.RiskLevel;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
